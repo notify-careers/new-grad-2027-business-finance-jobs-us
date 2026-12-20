@@ -4,19 +4,19 @@
 
 New grad 2027 business and finance jobs in the US: accounting, consulting, marketing, sales, operations and HR entry-level roles.
 
-**544 open roles in the United States.** Last updated: 2026-12-20. Every Apply link goes to the employer's own posting.
+**536 open roles in the United States.** Last updated: 2026-12-20. Every Apply link goes to the employer's own posting.
 
-<!-- rows: 544 -->
-<!-- digest: 8298d84fc83c3436 -->
+<!-- rows: 536 -->
+<!-- digest: 0d9d293cc6d8c75c -->
 <!-- expires:  -->
 
-## Browse 544 roles by category
+## Browse 536 roles by category
 
-- [Finance & Accounting](#finance--accounting) (139)
+- [Finance & Accounting](#finance--accounting) (138)
 - [Quant & Trading](#quant--trading) (14)
 - [Business, Strategy & Consulting](#business-strategy--consulting) (44)
-- [Sales & Marketing](#sales--marketing) (161)
-- [Operations & Customer Success](#operations--customer-success) (113)
+- [Sales & Marketing](#sales--marketing) (155)
+- [Operations & Customer Success](#operations--customer-success) (112)
 - [HR & Legal](#hr--legal) (73)
 
 Newest roles first. Date Posted = when the employer posted the role.
@@ -25,7 +25,6 @@ Newest roles first. Date Posted = when the employer posted the role.
 
 | Company | Role | Location | Apply | Date Posted |
 |---|---|---|---|---|
-| **Marsh McLennan** | Graduate Client Advisor | York, PA · England, United Kingdom | [Apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/York---Monks/Graduate-Client-Advisor_R_373959) | Dec 18 |
 | **Johnson Financial Group** | Relationship Banker (Entry Level) | <details><summary>7 locations</summary>Kenosha, WI<br>Madison, WI<br>Racine, WI<br>Sun Prairie, WI<br>Janesville, WI<br>De Pere, WI<br>Hayward, WI</details> | [Apply](https://careers-johnsonfinancialgroup.icims.com/jobs/4012/job) | Dec 17 |
 | **Louisiana State University Agricultural Center** | Accounting Analyst 1 (Entry Level) | United States | [Apply](https://lsu.wd1.myworkdayjobs.com/LSU/job/0204-Thomas-D-Boyd-Hall/Accounting-Analyst-1--Entry-Level-_R00122274) | Dec 17 |
 | **WealthBridge Financial Group** | Entry-Level Sales Agent- Licensing & Mentorship Provided | <details><summary>6 locations</summary>Hicksville, NY<br>New York, NY<br>Town of Huntington, NY<br>Brentwood, NY<br>Village of Babylon, NY<br>Village of Garden City, NY</details> | [Apply](https://apply.workable.com/wealthbridge-financial-group/j/2B811E81F7/) | Dec 17 |
@@ -260,7 +259,6 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **TikTok** | Brand Campaign Manager Graduate (TikTok Shop - Operations, Beauty, Food & Beverage) - 2027 Start (MS) | Seattle, WA | [Apply](https://lifeattiktok.com/search/7720040770436843781) | Dec 16 |
 | **84 Lumber** | Entry-Level Sales Trainee | Northport, AL | [Apply](https://careers-84lumber.icims.com/jobs/28576/job) | Dec 15 |
 | **Bish's RV** | Join our Graduate Sales talent pool! | <details><summary>26 locations</summary>Eldridge, IA<br>Tea, SD<br>Urbana, IA<br>Cheyenne, WY<br>Bozeman, MT<br>Billings, MT<br>Calera, AL<br>Murray, KY<br>Longview, TX<br>Meridian, ID<br>Traverse City, MI<br>Coldwater, MI<br>Anderson, IN<br>Idaho Falls, ID<br>Kalispell, MT<br>Oak Grove, KY<br>Great Falls, MT<br>Roca, NE<br>Ludington, MI<br>Kearney, NE<br>Fairfield, CA<br>Junction City, OR<br>Omaha, NE<br>Jerome, ID<br>North Salt Lake, UT<br>Piedmont, SD</details> | [Apply](https://recruiting2.ultipro.com/BIS1004BIRV/JobBoard/bb92f1a2-7d0a-4363-97d5-155dc4a2c071/OpportunityDetail?opportunityId=e5641379-f83a-401e-8cec-5d230a97e7ce) | Dec 15 |
-| **Marsh McLennan** | Sales Graduate Programme @MARSH | <details><summary>10 locations</summary>Florence, AL<br>Turin, Italy<br>Cavour, Italy<br>Genoa, Italy<br>Milan, Italy<br>Casalecchio di Reno, Italy<br>Rome, Italy<br>Veneto, Italy<br>Barberino di Mugello, Italy<br>Alcañiz, Spain</details> | [Apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/Milan---Viale-Bodio/Sales-Graduate-Programme--MARSH_R_376132) | Dec 15 |
 | **Atlassian** | Analyst Relations Associate, 2027 Graduate U.S. | San Francisco, CA | [Apply](https://careers-americas.icims.com/jobs/26002/job) | Dec 14 |
 | **Conicelli Management Group, Inc.** | Entry Level - Sales Manager | Conshohocken, PA | [Apply](https://secure7.saashr.com/ta/6176507.careers?ShowJob=738638941) | Dec 14 |
 | **Affirm** | Social Media Specialist - Community, Early Career (SF) | San Francisco, CA (remote) | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8228810003) | Dec 11 |
@@ -386,11 +384,6 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Honeywell** | Building Automation Early Career Sales Program- Recent Grad/Full Time | United States | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/160172) | Oct 13 |
 | **Road Equipment** | Outside Equipment Sales (Entry Level) | Charlestown, IN | [Apply](https://jobs.jobvite.com/roadequipment/job/ozWIAfwx?jv=6f7a574941667778) | Oct 13 |
 | **NXP Semiconductors** | Technical Sales & Applications Program (TSAP) – Technical Sales Engineer, Entry Level | San Jose, CA · Austin, TX · Herceg Novi, Montenegro | [Apply](https://nxp.myworkdayjobs.com/careers/job/Austin-Oakhill-Office/Technical-Sales---Applications-Program--TSAP----Technical-Sales-Engineer--Entry-Level_R-10066743) | Oct 8 |
-| **Salesforce** | Commercial Graduate Program - Sales Path - Hebrew Market | Dublin, OH | [Apply](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/ireland---dublin/commercial-graduate-program---sales-path---hebrew-market_jr363315-2) | Oct 8 |
-| ↳ | Commercial Graduate Rotation Program - Commercial Path - Danish Market | Dublin, OH | [Apply](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/ireland---dublin/commercial-graduate-rotation-program---commercial-path---danish-market_jr362645-1) | Oct 7 |
-| ↳ | Commercial Graduate Rotation Program - Commercial Path - BNL Dutch Speaking Market | Dublin, OH | [Apply](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/ireland---dublin/commercial-graduate-rotation-program---commercial-path---bnl-dutch-speaking-market_jr363186-1) | Oct 7 |
-| ↳ | Commercial Graduate Rotation Program - Commercial Path - German Speaking Market | Dublin, OH | [Apply](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/ireland---dublin/commercial-graduate-rotation-program---commercial-path---german-speaking-market_jr363355-2) | Oct 7 |
-| ↳ | Commercial Graduate Rotation Program - Solution Engineer Path - German Speaking Markets | Dublin, OH | [Apply](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/ireland---dublin/commercial-graduate-rotation-program---solution-engineer-path---german-speaking-markets_jr363351-1) | Oct 7 |
 | **Terex** | Graduate Sales Engineer | Cedar Rapids, IA · Durand, MI | [Apply](https://terex.wd1.myworkdayjobs.com/terexcareers/job/us-mi-durand/graduate-sales-engineer_req-14438) | Oct 2 |
 | **Dandy** | Business Development Representative (NY - Entry Level) | New York, NY | [Apply](https://jobs.ashbyhq.com/dandy/ab4d88b1-4a75-424a-bfa5-2b5cc7cb47de) | Oct 1 |
 | **Salesforce** | Business Development Associate (Early Career) | San Francisco, CA | [Apply](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/california---san-francisco/business-development-associate--early-career-_jr340479-1) | Oct 1 |
@@ -486,7 +479,6 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **General Matter** | Supply Chain (New Grad) | Los Angeles, CA | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5433457008) | Nov 10 |
 | **TikTok** | Project Manager Graduate (Linehaul Management) - 2027 Start | Middlesex, NJ | [Apply](https://lifeattiktok.com/search/7706600831827085621) | Nov 10 |
 | **J J McDonnell & Co** | Seafood Production and Packing Associate- Entry Level- Day Shift 7am to 3:30pm | Elkridge, MD | [Apply](https://recruiting.paylocity.com/recruiting/jobs/details/4651263) | Nov 9 |
-| **Thales** | Junior Supply Chain Engineering Analyst (New Grad) | <details><summary>4 locations</summary>Wilkinson, GA<br>Halifax, Canada<br>Ottawa, Canada<br>Area A (Mill Bay / Malahat), Canada</details> | [Apply](https://thales.wd3.myworkdayjobs.com/careers/job/ottawa/junior-supply-chain-engineering-analyst--new-grad-_r0346713-1) | Nov 8 |
 | **Ramp** | Customer Experience Associate \| New Grad | New York, NY · San Francisco, CA | [Apply](https://jobs.ashbyhq.com/ramp/fc971889-db1d-4a20-a25e-f282f9296936) | Nov 6 |
 | **Spinnaker Cementing Solutionshttpsspinnakeroil.comcontact** | Entry Level Field Bulk Loader - CDL Required | El Reno, OK | [Apply](https://rpcinc.wd1.myworkdayjobs.com/sos/job/sos-el-reno-ok/entry-level-field-bulk-loader---cdl-required_r0009128) | Nov 3 |
 | **Accenture** | Entry Level Advisory Program - Sourcing & Procurement Analyst - NAELFY27 | <details><summary>4 locations</summary>New York, NY<br>Boston, MA<br>Chicago, IL<br>Atlanta, GA</details> | [Apply](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/chicago-accenture-tower-corp/entry-level-advisory-program---sourcing---procurement-analyst---naelfy27_r00367105) | Oct 27 |
