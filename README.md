@@ -4,20 +4,20 @@
 
 New grad 2027 business and finance jobs in the US: accounting, consulting, marketing, sales, operations and HR entry-level roles.
 
-**536 open roles in the United States.** Last updated: 2026-12-20. Every Apply link goes to the employer's own posting.
+**541 open roles in the United States.** Last updated: 2026-12-21. Every Apply link goes to the employer's own posting.
 
-<!-- rows: 536 -->
-<!-- digest: 0d9d293cc6d8c75c -->
+<!-- rows: 541 -->
+<!-- digest: 1b69579cebbfa823 -->
 <!-- expires:  -->
 
-## Browse 536 roles by category
+## Browse 541 roles by category
 
-- [Finance & Accounting](#finance--accounting) (138)
+- [Finance & Accounting](#finance--accounting) (139)
 - [Quant & Trading](#quant--trading) (14)
-- [Business, Strategy & Consulting](#business-strategy--consulting) (44)
-- [Sales & Marketing](#sales--marketing) (155)
+- [Business, Strategy & Consulting](#business-strategy--consulting) (43)
+- [Sales & Marketing](#sales--marketing) (161)
 - [Operations & Customer Success](#operations--customer-success) (112)
-- [HR & Legal](#hr--legal) (73)
+- [HR & Legal](#hr--legal) (72)
 
 Newest roles first. Date Posted = when the employer posted the role.
 
@@ -25,6 +25,7 @@ Newest roles first. Date Posted = when the employer posted the role.
 
 | Company | Role | Location | Apply | Date Posted |
 |---|---|---|---|---|
+| **Marsh McLennan** | Graduate Client Advisor | York, PA · England, United Kingdom | [Apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/York---Monks/Graduate-Client-Advisor_R_373959) | Dec 18 |
 | **Johnson Financial Group** | Relationship Banker (Entry Level) | <details><summary>7 locations</summary>Kenosha, WI<br>Madison, WI<br>Racine, WI<br>Sun Prairie, WI<br>Janesville, WI<br>De Pere, WI<br>Hayward, WI</details> | [Apply](https://careers-johnsonfinancialgroup.icims.com/jobs/4012/job) | Dec 17 |
 | **Louisiana State University Agricultural Center** | Accounting Analyst 1 (Entry Level) | United States | [Apply](https://lsu.wd1.myworkdayjobs.com/LSU/job/0204-Thomas-D-Boyd-Hall/Accounting-Analyst-1--Entry-Level-_R00122274) | Dec 17 |
 | **WealthBridge Financial Group** | Entry-Level Sales Agent- Licensing & Mentorship Provided | <details><summary>6 locations</summary>Hicksville, NY<br>New York, NY<br>Town of Huntington, NY<br>Brentwood, NY<br>Village of Babylon, NY<br>Village of Garden City, NY</details> | [Apply](https://apply.workable.com/wealthbridge-financial-group/j/2B811E81F7/) | Dec 17 |
@@ -66,7 +67,6 @@ Newest roles first. Date Posted = when the employer posted the role.
 | ↳ | Entry Level – Financial Advisor - PA, Erie (2457) | United States | [Apply](https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=175135&lang=en) | Dec 4 |
 | **GAI Consultants** | Billing Specialist - Entry Level | City of Albany, NY | [Apply](https://recruiting.ultipro.com/GAI1001GAII/JobBoard/9e7a337c-fc28-4f1a-baf7-5872b4fb4763/OpportunityDetail?opportunityId=dd334973-14ea-4bde-831d-55acb951b013) | Dec 3 |
 | **GlobalFoundries** | Revenue Operations Analyst (2027 New College Graduate) | Austin, TX | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---Texas---Austin/Revenue-Operations-Analyst--2027-New-College-Graduate-_JR-2604454) | Dec 3 |
-| **One Federal Solution** | Financial Support Specialist (Entry Level) | Seattle, WA | [Apply](https://apply.workable.com/one-federal-solution/j/A3C838A2B7/) | Dec 3 |
 | **Voya Financial** | IM Entry Level Analyst Program: Alternative Fund Tax Analyst | New York, NY | [Apply](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/New-York-NY/IM-Entry-Level-Analyst-Program--Alternative-Fund-Tax-Analyst_JR0033439) | Dec 3 |
 | **GLC Advisors & Co.** | Class of 2027 Full Time Analyst | Los Angeles, CA | [Apply](https://job-boards.greenhouse.io/glcadvisors/jobs/5314911007) | Dec 2 |
 | **Voya Financial** | IM Entry Level Analyst Program: Jr. Middle Office Analyst | Atlanta, GA | [Apply](https://godirect.wd5.myworkdayjobs.com/voya_jobs/job/Atlanta-GA/IM-Entry-Level-Analyst-Program--Jr-Middle-Office-Analyst_JR0033443) | Dec 2 |
@@ -121,6 +121,7 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **LPL Financial Holdings** | New Grad January 2027 - Financial Service Professional (Fort Mill) | Charlotte, NC · Fort Mill, SC | [Apply](https://lplfinancial.wd1.myworkdayjobs.com/university/job/fort-millcharlotte/new-january-grad-2027---financial-service-professional--fort-mill-_r-052075) | Nov 4 |
 | **American International Group** | Early Career Risk Engineering Analyst, Property & Casualty | Melbourne, FL | [Apply](https://aig.wd1.myworkdayjobs.com/early_careers/job/melbourne/early-career-risk-engineering-analyst--property---casualty_jr2604323) | Nov 3 |
 | ↳ | Early Career Underwriting Analyst, Business Package | Melbourne, FL | [Apply](https://aig.wd1.myworkdayjobs.com/early_careers/job/melbourne/early-career-underwriting-analyst--business-package_jr2604322) | Nov 3 |
+| ↳ | Early Career Underwriting Analyst, Commercial Property | Melbourne, FL | [Apply](https://aig.wd1.myworkdayjobs.com/early_careers/job/melbourne/early-career-underwriting-analyst--commercial-property_jr2604340) | Nov 2 |
 | **Blue Origin, LLC** | New Graduate - Business Rotation Program – (Spring / Summer / Fall 2027 Start Date) | Washington | [Apply](https://blueorigin.wd5.myworkdayjobs.com/blueorigin/job/greater-seattle-area/new-graduate---business-rotation-program----spring---summer---fall-2027-start-date-_r72538) | Nov 2 |
 | **Equitable** | Entry Level – Wealth Manager - WI, Madison (5124) | Madison, WI | [Apply](https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=390173&lang=en) | Nov 2 |
 | ↳ | Entry Level - Wealth Manager - VA, Roanoke (6000) | Roanoke, VA | [Apply](https://equitable.taleo.net/careersection/eqh_1/jobdetail.ftl?job=383113&lang=en) | Nov 1 |
@@ -230,7 +231,6 @@ Newest roles first. Date Posted = when the employer posted the role.
 | ↳ | Entry-Level Industrial Commercial Real Estate Agent | Dallas, TX | [Apply](https://marcusmillichap.wd108.myworkdayjobs.com/MarcusMillichap/job/Dallas-Texas-United-States-of-America/Entry-Level-Industrial-Commercial-Real-Estate-Agent_R-200737) | Oct 1 |
 | **Shell** | Shell Graduate Program 2027 - United States | <details><summary>6 locations</summary>Woodcreek, TX<br>Norco, LA<br>Houston, TX<br>San Diego, CA<br>Midland, TX<br>Samal, Philippines</details> | [Apply](https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Texas---Houston---Woodcreek/Shell-Graduate-Program-2027---United-States_R205157-1) | Oct 1 |
 | **Hewlett Packard (HP)** | Business and Non-Technical Graduate Roles | <details><summary>4 locations</summary>Spring, TX<br>Corvallis, OR<br>Vancouver, WA<br>Palo Alto, CA</details> | [Apply](https://hp.wd5.myworkdayjobs.com/exteu-ac-careersite/job/spring-texas-united-states-of-america/business-and-non-technical-graduate-roles_3165700-1) | Sep 25 |
-| **GHD** | Graduate Consultant - Strategy & Commercial Advisory | Irvine, CA · San Francisco, CA | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28796) | Sep 21 |
 
 ## Sales & Marketing
 
@@ -252,13 +252,14 @@ Newest roles first. Date Posted = when the employer posted the role.
 | ↳ | Entry Level Sales Representative - Sacramento, CA | Sacramento, CA | [Apply](https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Sacramento-CA/Entry-Level-Sales-Representative---Sacramento--CA_R1587482) | Dec 17 |
 | ↳ | Entry Level Sales Representative - San Jose, CA | San Jose, CA | [Apply](https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/San-Jose-CA/Entry-Level-Sales-Representative---San-Jose--CA_R1587486) | Dec 17 |
 | **PPG** | Entry-Level Sales Representative - Aerospace | Atlanta, GA | [Apply](https://ppg.wd5.myworkdayjobs.com/PPG_CAREERS/job/USA---Atlanta-W-Town-Point-Dr-Office/Entry-Level-Sales-Representative---Aerospace_JR2616100) | Dec 17 |
-| **Boeing** | CH-47 Entry Level Engineering Data Specialist | Ridley Park, PA | [Apply](https://boeing.wd1.myworkdayjobs.com/external_subsidiary/job/USA---Ridley-Park-PA/CH-47-Entry-Level-Engineering-Data-Specialist_JR2026530210) | Dec 16 |
+| **Boeing** | CH-47 Entry Level Engineering Data Specialist | Ridley Park, PA | [Apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Ridley-Park-PA/CH-47-Entry-Level-Engineering-Data-Specialist_JR2026530210-1) | Dec 16 |
 | **Hewlett Packard Enterprise** | Associate Sales Engineer Graduate | Spring, TX · Durham, NC | [Apply](https://hpe.wd5.myworkdayjobs.com/ACJobSite/job/Spring-Texas-United-States-of-America/Associate-Sales-Engineer-Graduate_1217410-2) | Dec 16 |
 | **Hibu** | Entry Level - Outside Sales Representative | <details><summary>5 locations</summary>Derry, NH<br>Worcester, MA<br>Burlington, MA<br>Hartford, CT<br>Edison, NJ</details> | [Apply](https://careers.hibu.com/us/en/job/P-103302) | Dec 16 |
 | ↳ | Entry Level Outside Sales Representative | <details><summary>32 locations</summary>Atlanta, GA<br>Baton Rouge, LA<br>Wilmington, NC<br>Boynton Beach, FL<br>Newark, DE<br>Orange Park, FL<br>Macon, GA<br>Marietta, GA<br>Newnan, GA<br>Daytona Beach, FL<br>Denver, CO<br>Salt Lake City, UT<br>Missoula, MT<br>Butte, MT<br>Great Falls, MT<br>Bismarck, ND<br>Minot, ND<br>Casper, WY<br>Helena, MT<br>Omaha, NE<br>Wichita, KS<br>Cedar Rapids, IA<br>Oklahoma City, OK<br>Sioux Falls, SD<br>Kansas City, MO<br>Myrtle Beach, SC<br>Charlotte, NC<br>Fayetteville, NC<br>Raleigh, NC<br>Naperville, IL<br>Green Bay, WI<br>Rochester, MN</details> | [Apply](https://careers.hibu.com/us/en/job/P-103289) | Dec 16 |
 | **TikTok** | Brand Campaign Manager Graduate (TikTok Shop - Operations, Beauty, Food & Beverage) - 2027 Start (MS) | Seattle, WA | [Apply](https://lifeattiktok.com/search/7720040770436843781) | Dec 16 |
 | **84 Lumber** | Entry-Level Sales Trainee | Northport, AL | [Apply](https://careers-84lumber.icims.com/jobs/28576/job) | Dec 15 |
 | **Bish's RV** | Join our Graduate Sales talent pool! | <details><summary>26 locations</summary>Eldridge, IA<br>Tea, SD<br>Urbana, IA<br>Cheyenne, WY<br>Bozeman, MT<br>Billings, MT<br>Calera, AL<br>Murray, KY<br>Longview, TX<br>Meridian, ID<br>Traverse City, MI<br>Coldwater, MI<br>Anderson, IN<br>Idaho Falls, ID<br>Kalispell, MT<br>Oak Grove, KY<br>Great Falls, MT<br>Roca, NE<br>Ludington, MI<br>Kearney, NE<br>Fairfield, CA<br>Junction City, OR<br>Omaha, NE<br>Jerome, ID<br>North Salt Lake, UT<br>Piedmont, SD</details> | [Apply](https://recruiting2.ultipro.com/BIS1004BIRV/JobBoard/bb92f1a2-7d0a-4363-97d5-155dc4a2c071/OpportunityDetail?opportunityId=e5641379-f83a-401e-8cec-5d230a97e7ce) | Dec 15 |
+| **Marsh McLennan** | Sales Graduate Programme @MARSH | <details><summary>10 locations</summary>Florence, AL<br>Turin, Italy<br>Cavour, Italy<br>Genoa, Italy<br>Milan, Italy<br>Casalecchio di Reno, Italy<br>Rome, Italy<br>Veneto, Italy<br>Barberino di Mugello, Italy<br>Alcañiz, Spain</details> | [Apply](https://mmc.wd1.myworkdayjobs.com/MMC/job/Milan---Viale-Bodio/Sales-Graduate-Programme--MARSH_R_376132) | Dec 15 |
 | **Atlassian** | Analyst Relations Associate, 2027 Graduate U.S. | San Francisco, CA | [Apply](https://careers-americas.icims.com/jobs/26002/job) | Dec 14 |
 | **Conicelli Management Group, Inc.** | Entry Level - Sales Manager | Conshohocken, PA | [Apply](https://secure7.saashr.com/ta/6176507.careers?ShowJob=738638941) | Dec 14 |
 | **Affirm** | Social Media Specialist - Community, Early Career (SF) | San Francisco, CA (remote) | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8228810003) | Dec 11 |
@@ -300,7 +301,7 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **HERTRICH Family of Automobile Dealerships** | Auto Sales Consultant (Entry Level/Experienced Professional)- Pocomoke CDJR Ford | Pocomoke City, MD | [Apply](https://hertrichs.applicantpro.com/jobs/4293035) | Dec 2 |
 | **DSI** | Entry Level Sales - Property Experience Specialist - DIRECTV | <details><summary>6 locations</summary>Dallas, TX<br>New York, NY<br>Fort Worth, TX<br>Los Angeles, CA<br>Jacksonville, FL<br>Chicago, IL</details> | [Apply](https://apply.workable.com/dsi-systems/j/4BC43B369C/) | Dec 1 |
 | **HERTRICH Family of Automobile Dealerships** | Automotive Sales Representative – Entry Level / Experienced Pros - Easton Kia | Easton, MD | [Apply](https://hertrichs.applicantpro.com/jobs/4292292) | Dec 1 |
-| **Renuity** | Entry Level Sales Development Specialist - Springfield, PA | Springfield Township, PA | [Apply](https://jobs.ashbyhq.com/renuity/8b1728df-39db-4ce1-8e37-3c3d39113774) | Dec 1 |
+| **Renuity** | Entry Level Sales Specialist - Springfield, PA | Springfield, PA | [Apply](https://jobs.ashbyhq.com/renuity/8b1728df-39db-4ce1-8e37-3c3d39113774) | Dec 1 |
 | **Allied Universal** | Sales Account Specialist - Entry Level | Dallas, TX | [Apply](https://corporatecareers-aus.icims.com/jobs/1765961/job) | Nov 30 |
 | **Amazon** | Business Developer (Sales) - Early Career - 2027, Amazon Shipping | Bellevue, WA | [Apply](https://www.amazon.jobs/en/jobs/10616956) | Nov 30 |
 | **Avery Dennison** | Sales Early Career Program (ECP) Associate | Mentor, OH | [Apply](https://jobs.smartrecruiters.com/AveryDennison/744000164387649) | Nov 30 |
@@ -330,7 +331,7 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Bask Health** | Associate Solutions Engineer, New Grad | Remote | [Apply](https://apply.workable.com/bask-health-1/j/AC6A87E0C2/) | Nov 17 |
 | ↳ | Business Development Representative, New Grad | Remote | [Apply](https://apply.workable.com/bask-health-1/j/A9930609B4/) | Nov 17 |
 | ↳ | Sales Development Representative, Entry Level | Remote | [Apply](https://apply.workable.com/bask-health-1/j/9118C03198/) | Nov 17 |
-| **Momentum Solar** | Entry Level Sales - $5,000 in New Hire Bonuses | <details><summary>8 locations</summary>Fort Myers, FL<br>Tampa, FL<br>New York, NY<br>Piscataway Township, NJ<br>Orlando, FL<br>Cape Coral, FL<br>Hartford, CT<br>Ocoee, FL</details> | [Apply](https://careers.momentumsolar.com/us/en/job/P-103869) | Nov 17 |
+| **Momentum Solar** | Entry Level Sales - $5,000 in New Hire Bonuses | <details><summary>9 locations</summary>Fort Myers, FL<br>Tampa, FL<br>New York, NY<br>Piscataway Township, NJ<br>Orlando, FL<br>Cape Coral, FL<br>Bronx, NY<br>Hartford, CT<br>Ocoee, FL</details> | [Apply](https://careers.momentumsolar.com/us/en/job/P-103869) | Nov 17 |
 | **Nexstar Media Group** | Multi-Media Account Executive - Entry Level | City of Albany, NY | [Apply](https://nexstar.wd5.myworkdayjobs.com/nexstar/job/NY-Albany/Multi-Media-Account-Executive---Entry-Level_REQ-42412) | Nov 17 |
 | **Dell Technologies** | Inside Product Specialist - Early Career | Round Rock, TX | [Apply](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/302716) | Nov 16 |
 | **Uber** | Entry Level Sales, Account Representative, Chicago - January Start Date | Chicago, IL | [Apply](https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304477) | Nov 16 |
@@ -384,6 +385,11 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Honeywell** | Building Automation Early Career Sales Program- Recent Grad/Full Time | United States | [Apply](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/160172) | Oct 13 |
 | **Road Equipment** | Outside Equipment Sales (Entry Level) | Charlestown, IN | [Apply](https://jobs.jobvite.com/roadequipment/job/ozWIAfwx?jv=6f7a574941667778) | Oct 13 |
 | **NXP Semiconductors** | Technical Sales & Applications Program (TSAP) – Technical Sales Engineer, Entry Level | San Jose, CA · Austin, TX · Herceg Novi, Montenegro | [Apply](https://nxp.myworkdayjobs.com/careers/job/Austin-Oakhill-Office/Technical-Sales---Applications-Program--TSAP----Technical-Sales-Engineer--Entry-Level_R-10066743) | Oct 8 |
+| **Salesforce** | Commercial Graduate Program - Sales Path - Hebrew Market | Dublin, OH | [Apply](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/ireland---dublin/commercial-graduate-program---sales-path---hebrew-market_jr363315-2) | Oct 8 |
+| ↳ | Commercial Graduate Rotation Program - Commercial Path - Danish Market | Dublin, OH | [Apply](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/ireland---dublin/commercial-graduate-rotation-program---commercial-path---danish-market_jr362645-1) | Oct 7 |
+| ↳ | Commercial Graduate Rotation Program - Commercial Path - BNL Dutch Speaking Market | Dublin, OH | [Apply](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/ireland---dublin/commercial-graduate-rotation-program---commercial-path---bnl-dutch-speaking-market_jr363186-1) | Oct 7 |
+| ↳ | Commercial Graduate Rotation Program - Commercial Path - German Speaking Market | Dublin, OH | [Apply](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/ireland---dublin/commercial-graduate-rotation-program---commercial-path---german-speaking-market_jr363355-2) | Oct 7 |
+| ↳ | Commercial Graduate Rotation Program - Solution Engineer Path - German Speaking Markets | Dublin, OH | [Apply](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/ireland---dublin/commercial-graduate-rotation-program---solution-engineer-path---german-speaking-markets_jr363351-1) | Oct 7 |
 | **Terex** | Graduate Sales Engineer | Cedar Rapids, IA · Durand, MI | [Apply](https://terex.wd1.myworkdayjobs.com/terexcareers/job/us-mi-durand/graduate-sales-engineer_req-14438) | Oct 2 |
 | **Dandy** | Business Development Representative (NY - Entry Level) | New York, NY | [Apply](https://jobs.ashbyhq.com/dandy/ab4d88b1-4a75-424a-bfa5-2b5cc7cb47de) | Oct 1 |
 | **Salesforce** | Business Development Associate (Early Career) | San Francisco, CA | [Apply](https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/california---san-francisco/business-development-associate--early-career-_jr340479-1) | Oct 1 |
@@ -401,12 +407,10 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Prysmian Cables and Systems Usa** | Operations - Graduate Program | <details><summary>13 locations</summary>Abbeville, SC<br>Willimantic, CT<br>McKinney, TX<br>Jackson, TN<br>Indianapolis, IN<br>Taunton, MA<br>Lexington, SC<br>Sedalia, MO<br>Du Quoin, IL<br>Highland Heights, KY<br>Williamsport, PA<br>Claremont, NC<br>Lincoln, RI</details> | [Apply](https://prysmiangroup.wd3.myworkdayjobs.com/Careers/job/Highland-Heights-KY/Operations---Graduate-Program_R-39744-1) | Dec 18 |
 | **Twin City Fan Companies** | Warehouse Associate (1st shift) - Entry level pay starting at $18.50/hr | Mitchell, SD · Elkton, SD | [Apply](https://recruiting2.ultipro.com/TWI1005TCFCL/JobBoard/f84c5b96-bb5b-4d70-ae90-2cf146bcf6c2/OpportunityDetail?opportunityId=a3c07ee1-843e-4adc-8a34-ffdbb4747c0a) | Dec 18 |
 | **USAA** | Job Posting Title Insurance Sales & Service Rep \| Licensed & Entry-Level Opportunities \| Up to $2,000 Signing… | Colorado Springs, CO | [Apply](https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/Colorado-Springs-Campus/Job-Posting-Title-Insurance-Sales---Service-Rep---Licensed---Entry-Level-Opportunities---Up-to--2-000-Signing-Bonus_R0123330-1) | Dec 18 |
-| **Ferguson Enterprises** | Warehouse Associate - Entry Level | <details><summary>9 locations</summary>Roswell, GA<br>Fort Smith, AR<br>Chattanooga, TN<br>Tamarac, FL<br>Columbia, SC<br>Seattle, WA<br>West Palm Beach, FL<br>Port Saint Lucie, FL<br>Chicopee, MA</details> | [Apply](https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Roswell-GA/Warehouse-Associate---Entry-Level_R-143147) | Dec 17 |
+| **Ferguson Enterprises** | Warehouse Associate - Entry Level | <details><summary>8 locations</summary>Roswell, GA<br>Fort Smith, AR<br>Chattanooga, TN<br>Tamarac, FL<br>Columbia, SC<br>Seattle, WA<br>Port Saint Lucie, FL<br>Chicopee, MA</details> | [Apply](https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Roswell-GA/Warehouse-Associate---Entry-Level_R-143147) | Dec 17 |
 | **MP Systems** | Material Handler - Entry Level | Enfield, CT | [Apply](https://mpsystems.teamtailor.com/jobs/8905336) | Dec 17 |
 | **Clean Harbors** | Entry-Level Hazardous Waste Technician (Hazardous Material Tech I) | Irvine, CA · Anaheim, CA | [Apply](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/170007) | Dec 16 |
-| **Gartner** | Client Relations Specialist - Great for Recent Grads | Fort Myers, FL · Irving, TX | [Apply](https://gartner.wd5.myworkdayjobs.com/EXT/job/Fort-Myers-FL/Client-Relations-Specialist---Great-for-Recent-Grads_116820-1) | Dec 16 |
 | **Lockheed Martin** | Items Analyst Asc - Early Career | Marietta, GA · Fort Worth, TX | [Apply](https://lockheedmartin.eightfold.ai/careers/job/996477786051) | Dec 16 |
-| **Stark Future** | Aftersales Service Graduate Program | Ohio | [Apply](https://starkfuture.teamtailor.com/jobs/8898536) | Dec 16 |
 | **Fort Wayne Metals** | Manufacturing – Shipping (Entry Level) Up to $21.45/hr in 6 months - No Weekends | Fort Wayne, IN | [Apply](https://secure3.saashr.com/ta/6014154.careers?ShowJob=1074049860) | Dec 15 |
 | **Cmmg, Inc.** | Shipping Associate – Entry Level, Paid Training | Boonville, MO | [Apply](https://secure6.saashr.com/ta/6183015.careers?ShowJob=722137303) | Dec 14 |
 | **Conagra Brands** | 1st Shift Entry Level Line Service | Marshall, MO | [Apply](https://conagrabrands.wd1.myworkdayjobs.com/Careers_US/job/Marshall-Missouri/XMLNAME-1st-Shift-Entry-Level-Line-Service_Req-041592) | Dec 14 |
@@ -432,7 +436,7 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Boeing** | Entry Level or Associate Procurement Agent | Oklahoma City, OK · Tukwila, WA · Everett, WA | [Apply](https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Tukwila-WA/Entry-Level-or-Associate-Procurement-Agent_JR2026530934-1) | Dec 7 |
 | **Jear Logistics** | Logistics Executive - Entry Level Sales | Atlanta, GA · Kansas City, KS · Charleston, SC | [Apply](https://recruiting.paylocity.com/recruiting/jobs/details/4160886) | Dec 7 |
 | ↳ | Logistics Executive - Entry-Level Sales | Tampa, FL | [Apply](https://recruiting.paylocity.com/recruiting/jobs/details/1038739) | Dec 7 |
-| **USAA** | Insurance Sales & Service Rep \| Licensed & Entry-Level Opportunities \| Up to $2,000 Signing Bonus | Tampa, FL · Phoenix, AZ · Colorado Springs, CO | [Apply](https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/Tampa-Campus/Insurance-Sales---Service-Rep---Licensed---Entry-Level-Opportunities---Up-to--2-000-Signing-Bonus_R0122944) | Dec 7 |
+| **USAA** | Insurance Sales & Service Rep \| Licensed & Entry-Level Opportunities \| Up to $2,000 Signing Bonus | Tampa, FL · Phoenix, AZ | [Apply](https://usaa.wd1.myworkdayjobs.com/USAAJOBSWD/job/Tampa-Campus/Insurance-Sales---Service-Rep---Licensed---Entry-Level-Opportunities---Up-to--2-000-Signing-Bonus_R0122944) | Dec 7 |
 | **Reyes Holdings** | Entry Level Local CDL A Truck Driver | Whitewater, WI · St. Johns, MI | [Apply](https://careers-martinbrower.icims.com/jobs/43108/job) | Dec 4 |
 | **Cardless** | Customer Support Team Member (New Grad) | Remote | [Apply](https://jobs.ashbyhq.com/cardless/306e823d-4645-49b9-87c8-fedb1938857f) | Dec 3 |
 | **Teradyne** | Field Service Engineer, New College Graduate (Teradyne, Irvine CA) | Irvine, CA | [Apply](https://jobs.teradyne.com/Teradyne/job/Irvine-Field-Service-Engineer%2C-New-College-Graduate-%28Teradyne%2C-Irvine-CA%29-CA-92602/1455506400/) | Dec 3 |
@@ -448,6 +452,7 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Expeditors** | Entry Level Specialist | Aurora, CO (remote) | [Apply](https://jobs.smartrecruiters.com/Expeditors/744000164619167) | Dec 1 |
 | **PCI Pharma Services** | Warehouse Materials Management Associate - Entry Level | San Diego, CA | [Apply](https://pciservices.wd1.myworkdayjobs.com/External/job/San-Diego-CA-USA/Warehouse-Associate---Entry-Level_JR119231) | Dec 1 |
 | **Teradyne** | Field Service Engineer, New College Graduate, (Teradyne, Austin, TX) | North Reading, MA | [Apply](https://jobs.teradyne.com/Teradyne/job/North-Reading-Field-Service-Engineer%2C-New-College-Graduate%2C-%28Teradyne%2C-Austin%2C-TX%29-MA/1454993700/) | Dec 1 |
+| **Trinity Health** | Entry Level Supply Technician - Dubuque | Dubuque, IA | [Apply](https://trinityhealth.wd1.myworkdayjobs.com/Jobs/job/Mercy-Medical-Center---Dubuque-Iowa/Entry-Level-Supply-Technician---Dubuque_00708405-1) | Dec 1 |
 | **ValorVIP** | Inbound Toll Collections Agent (Entry-Level) | Tampa, FL | [Apply](https://careers-valorvip.icims.com/jobs/49032/job) | Dec 1 |
 | ↳ | Spanish Tolling Call Center Representative (Entry-Level) | Tampa, FL · Dallas, TX | [Apply](https://careers-valorvip.icims.com/jobs/48044/job) | Dec 1 |
 | **AECOM** | Entry Level MEP/ Purchasing Agent - AECOM Tishman | New York, NY | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000164376749) | Nov 30 |
@@ -479,6 +484,7 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **General Matter** | Supply Chain (New Grad) | Los Angeles, CA | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5433457008) | Nov 10 |
 | **TikTok** | Project Manager Graduate (Linehaul Management) - 2027 Start | Middlesex, NJ | [Apply](https://lifeattiktok.com/search/7706600831827085621) | Nov 10 |
 | **J J McDonnell & Co** | Seafood Production and Packing Associate- Entry Level- Day Shift 7am to 3:30pm | Elkridge, MD | [Apply](https://recruiting.paylocity.com/recruiting/jobs/details/4651263) | Nov 9 |
+| **Thales** | Junior Supply Chain Engineering Analyst (New Grad) | <details><summary>4 locations</summary>Wilkinson, GA<br>Halifax, Canada<br>Ottawa, Canada<br>Area A (Mill Bay / Malahat), Canada</details> | [Apply](https://thales.wd3.myworkdayjobs.com/careers/job/ottawa/junior-supply-chain-engineering-analyst--new-grad-_r0346713-1) | Nov 8 |
 | **Ramp** | Customer Experience Associate \| New Grad | New York, NY · San Francisco, CA | [Apply](https://jobs.ashbyhq.com/ramp/fc971889-db1d-4a20-a25e-f282f9296936) | Nov 6 |
 | **Spinnaker Cementing Solutionshttpsspinnakeroil.comcontact** | Entry Level Field Bulk Loader - CDL Required | El Reno, OK | [Apply](https://rpcinc.wd1.myworkdayjobs.com/sos/job/sos-el-reno-ok/entry-level-field-bulk-loader---cdl-required_r0009128) | Nov 3 |
 | **Accenture** | Entry Level Advisory Program - Sourcing & Procurement Analyst - NAELFY27 | <details><summary>4 locations</summary>New York, NY<br>Boston, MA<br>Chicago, IL<br>Atlanta, GA</details> | [Apply](https://accenture.wd103.myworkdayjobs.com/accenturecareers/job/chicago-accenture-tower-corp/entry-level-advisory-program---sourcing---procurement-analyst---naelfy27_r00367105) | Oct 27 |
@@ -584,8 +590,7 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Department of Justice** | Attorney (Entry-Level) | Washington, DC | [Apply](https://www.usajobs.gov/job/887272600) | Sep 30 |
 | **TikTok** | Immigrations Operations Analyst Graduate (Work Visa) - 2027 Start | San Jose, CA | [Apply](https://lifeattiktok.com/search/7691089758729046277) | Sep 29 |
 | **Aerotek** | Entry Level Recruiter/Sales Trainee - Columbus, OH | Dublin, OH | [Apply](https://careers-aerotek.icims.com/jobs/12668/job) | Sep 28 |
-| **ByteDance** | Organizational Effectiveness Graduate (RD Mid-Platform) - 2027 Start | San Jose, CA | [Apply](https://joinbytedance.com/search/7688391015880083717) | Sep 22 |
-| **Aerotek** | Entry Level Recruiter/Sales Trainee - South Bend, IN | South Bend, IN | [Apply](https://careers-aerotek.icims.com/jobs/13870/job) | Sep 21 |
+| ↳ | Entry Level Recruiter/Sales Trainee - South Bend, IN | South Bend, IN | [Apply](https://careers-aerotek.icims.com/jobs/13870/job) | Sep 21 |
 
 ## How this list works
 
